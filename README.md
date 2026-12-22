@@ -7,9 +7,9 @@
 
 **[Try 4 workflow demos](https://gokselkacar.github.io/how-i-work/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](#selected-work)**
 
-I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies I work on [four products](#selected-work) across web, mobile and cloud. I start with what users and the business need, then work out what to build and how to test it.
+I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies we're developing [four products](#selected-work) across web, mobile and cloud, and I lead the day-to-day product and development work. I turn business needs into requirements, design the user journeys, direct the AI agents and check the results.
 
-I work mainly with Claude Code and Codex. I built my workflow over months of daily use on real products and still change it as I learn. The agents do most of the hands-on work, from writing code and marketing copy to editing product films. I plan the work, then check the agents' reviews and the result before release.
+I work mainly with Claude Code and Codex. I built my workflow over months of daily use on real products and still change it as I learn. The agents do most of the hands-on work, from writing code and marketing copy to editing product films. I plan the work, check the agents' reviews and make sure each change meets the requirements.
 
 <a href="https://www.linkedin.com/in/gokselkacaroglu/"><img src="./assets/readme/pill-linkedin.webp" height="30" alt="LinkedIn"></a>
 <a href="mailto:goksel.kacar@hotmail.com"><img src="./assets/readme/pill-email.webp" height="30" alt="Email"></a>
@@ -20,7 +20,7 @@ I work mainly with Claude Code and Codex. I built my workflow over months of dai
 <p>
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/responsibilities-small.svg">
-  <img src="./assets/readme/responsibilities.svg" width="100%" alt="Product strategy. I work out what to build and why, then turn needs into requirements, user journeys and acceptance criteria. Software delivery. I plan the work, split it between agents and check their reviews. A separate agent verifies each change before it merges. Marketing and content. I set the message and the voice. Agents draft site copy, product pages and case studies. I edit them. Video and images. Agents record product films from the real product and edit them as code. I direct them and review each cut. Documents and decisions. Agents research the options and write specs, policies and decision briefs. I read them and decide. Operations. Agents handle releases, monitoring, costs and trackers under rules I wrote. Production changes wait for my approval.">
+  <img src="./assets/readme/responsibilities.svg" width="100%" alt="Product strategy. I work out what to build and why, then turn needs into requirements, user journeys and acceptance criteria. Software delivery. I plan the work, split it between agents and check their reviews. A separate agent verifies each change before it merges. Marketing and content. I set the message and the voice. Agents draft site copy, product pages and case studies. I edit them. Video and images. Agents record product films from the real product and edit them as code. I direct them and review each cut. Documents and decisions. Agents research the options and write specs, policies and decision briefs. I review them and recommend what to do. Operations. Agents help with releases, monitoring, costs and trackers. I set their limits and check their work.">
 </picture>
 </p>
 
@@ -55,7 +55,7 @@ My review and approval rules can vary by repository and environment.
 <a href="https://github.com/gokselkacar/how-i-work">
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/workflow-small.svg">
-  <img src="./assets/readme/workflow.svg" width="100%" alt="One coordinator, many workers. One session hands out bounded tasks. Only it may merge or deploy. Review by risk. Each change gets a tier from its files. Higher tiers get two different models. Independent verification. An agent who didn&#x27;t write or fix the change tests the exact commit. Written authority. Agents run the dev environment. Staging and production wait for me. Decisions on record. Agents search what I already decided before they recommend anything.">
+  <img src="./assets/readme/workflow.svg" width="100%" alt="One coordinator, many workers. One session hands out bounded tasks. Only it may merge or deploy. Review by risk. Each change gets a tier from its files. Higher tiers get two different models. Independent verification. An agent who didn&#x27;t write or fix the change tests the exact commit. Written authority. Agents get different permissions in each environment. High-risk steps need a person. Decisions on record. Agents search what I already decided before they recommend anything.">
 </picture>
 </a>
 </p>
@@ -67,7 +67,7 @@ The full set, with the templates I use, is in [how-i-work](https://github.com/go
 <details>
 <summary>My setup in November 2026</summary>
 
-I wrote 12 skills for recurring jobs. I used 12 worker profiles, each with a fixed model, effort and tool set. The files a change touched determined which of three review tiers it received. Every repository shared one delivery specification.
+I wrote and adapted skills for recurring jobs. I used 12 worker profiles, each with a fixed model, effort and tool set. The files a change touched determined which of three review tiers it received. I used one delivery process for all of it.
 
 [How I divided the work](https://github.com/gokselkacar/how-i-work/blob/main/docs/01-operating-model.md)
 
@@ -75,7 +75,7 @@ I wrote 12 skills for recurring jobs. I used 12 worker profiles, each with a fix
 
 ## Where I do this now
 
-I am an AI Solution Developer at StartNew Technologies, where I have worked since October 2025. We have a career-readiness platform, an events platform, a boat marketplace and a company website. I work on product requirements, user journeys and delivery with AI coding agents. I also worked on the AI-assisted curation of assessment questions. StartNew Technologies owns these products.
+I have worked at StartNew Technologies as an AI Solution Developer since October 2025. I lead the day-to-day product and development work on the company's career-readiness platform, events platform, boat marketplace and website. I set up and run the AI agent workflow we use to build and operate them. I also directed the AI-assisted curation of assessment questions.
 
 **These figures are from November 2026.**
 

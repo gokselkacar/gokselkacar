@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="734" height="349" viewBox="0 0 734 349" role="img" aria-labelledby="title desc">
   <title id="title">How I work with AI agents</title>
-  <desc id="desc">One coordinator, many workers. One session hands out bounded tasks. Only it may merge or deploy. Review by risk. Each change gets a tier from its files. Higher tiers get two different models. Independent verification. An agent who didn&#x27;t write or fix the change tests the exact commit. Written authority. Agents run the dev environment. Staging and production wait for me. Decisions on record. Agents search what I already decided before they recommend anything.</desc>
+  <desc id="desc">One coordinator, many workers. One session hands out bounded tasks. Only it may merge or deploy. Review by risk. Each change gets a tier from its files. Higher tiers get two different models. Independent verification. An agent who didn&#x27;t write or fix the change tests the exact commit. Written authority. Agents get different permissions in each environment. High-risk steps need a person. Decisions on record. Agents search what I already decided before they recommend anything.</desc>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
     <rect x=".6" y=".6" width="732.8" height="347.8" rx="14" fill="#111a29" stroke="#2a3b51" stroke-width="1.2"/>
     <path d="M33 41v268" fill="none" stroke="#385568" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
@@ -25,8 +25,8 @@
     <circle cx="33" cy="242" r="14" fill="#152439" stroke="#4ed9bf" stroke-width="1.35"/>
     <text x="33" y="246.7" font-size="13.5" fill="#4ed9bf" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
     <text x="62" y="247" font-size="17" fill="#f2f6fc" font-weight="645" text-anchor="start" letter-spacing="-0.38">Written authority</text>
-    <text x="329" y="236" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Agents run the dev environment.</text>
-    <text x="329" y="257" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Staging and production wait for me.</text>
+    <text x="329" y="236" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Permissions differ by environment.</text>
+    <text x="329" y="257" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">High-risk steps need a person.</text>
     <path d="M62 275H714" fill="none" stroke="#2a3b51" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
     <circle cx="33" cy="309" r="14" fill="#152439" stroke="#4ed9bf" stroke-width="1.35"/>
     <text x="33" y="313.7" font-size="13.5" fill="#4ed9bf" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
