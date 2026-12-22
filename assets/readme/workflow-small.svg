@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="477" viewBox="0 0 360 477" role="img" aria-labelledby="title desc">
+  <title id="title">How I work with AI agents</title>
+  <desc id="desc">One coordinator, many workers. One session hands out bounded tasks. Only it may merge or deploy. Review by risk. Each change gets a tier from its files. Higher tiers get two different models. Independent verification. An agent who didn&#x27;t write or fix the change tests the exact commit. Written authority. Agents run the dev environment. Staging and production wait for me. Decisions on record. Agents search what I already decided before they recommend anything.</desc>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x=".6" y=".6" width="358.8" height="475.8" rx="14" fill="#111a29" stroke="#2a3b51" stroke-width="1.2"/>
+    <path d="M29 33v368" fill="none" stroke="#385568" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <circle cx="29" cy="33" r="14" fill="#152439" stroke="#93b7ff" stroke-width="1.35"/>
+    <text x="29" y="37.7" font-size="13.5" fill="#93b7ff" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+    <text x="55" y="38" font-size="17" fill="#f2f6fc" font-weight="645" text-anchor="start" letter-spacing="-0.38">One coordinator, many workers</text>
+    <text x="55" y="63" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">One session hands out bounded tasks.</text>
+    <text x="55" y="84" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Only it may merge or deploy.</text>
+    <path d="M55 102H340" fill="none" stroke="#2a3b51" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <circle cx="29" cy="125" r="14" fill="#152439" stroke="#93b7ff" stroke-width="1.35"/>
+    <text x="29" y="129.7" font-size="13.5" fill="#93b7ff" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+    <text x="55" y="130" font-size="17" fill="#f2f6fc" font-weight="645" text-anchor="start" letter-spacing="-0.38">Review by risk</text>
+    <text x="55" y="155" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Each change gets a tier from its files.</text>
+    <text x="55" y="176" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Higher tiers get two different models.</text>
+    <path d="M55 194H340" fill="none" stroke="#2a3b51" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <circle cx="29" cy="217" r="14" fill="#152439" stroke="#ffcc83" stroke-width="1.35"/>
+    <text x="29" y="221.7" font-size="13.5" fill="#ffcc83" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+    <text x="55" y="222" font-size="17" fill="#f2f6fc" font-weight="645" text-anchor="start" letter-spacing="-0.38">Independent verification</text>
+    <text x="55" y="247" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">An agent who didn&#x27;t write or fix</text>
+    <text x="55" y="268" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">the change tests the exact commit.</text>
+    <path d="M55 286H340" fill="none" stroke="#2a3b51" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <circle cx="29" cy="309" r="14" fill="#152439" stroke="#4ed9bf" stroke-width="1.35"/>
+    <text x="29" y="313.7" font-size="13.5" fill="#4ed9bf" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+    <text x="55" y="314" font-size="17" fill="#f2f6fc" font-weight="645" text-anchor="start" letter-spacing="-0.38">Written authority</text>
+    <text x="55" y="339" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Agents run the dev environment.</text>
+    <text x="55" y="360" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Staging and production wait for me.</text>
+    <path d="M55 378H340" fill="none" stroke="#2a3b51" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <circle cx="29" cy="401" r="14" fill="#152439" stroke="#4ed9bf" stroke-width="1.35"/>
+    <text x="29" y="405.7" font-size="13.5" fill="#4ed9bf" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+    <text x="55" y="406" font-size="17" fill="#f2f6fc" font-weight="645" text-anchor="start" letter-spacing="-0.38">Decisions on record</text>
+    <text x="55" y="431" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">Agents search what I already decided</text>
+    <text x="55" y="452" font-size="16" fill="#bccbdc" font-weight="440" text-anchor="start" letter-spacing="-0.12">before they recommend anything.</text>
+  </g>
+</svg>

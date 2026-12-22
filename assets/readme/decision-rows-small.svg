@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="164" viewBox="0 0 360 164" role="img" aria-labelledby="title desc">
+  <title id="title">Complete rows kept in a 151-row test table</title>
+  <desc id="desc">One block kept 65 complete rows. Indexing each dated row separately kept all 151.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#151f31"/><stop offset="1" stop-color="#0d1522"/></linearGradient>
+    <linearGradient id="teal"><stop stop-color="#35c5bf"/><stop offset="1" stop-color="#51e4bb"/></linearGradient>
+  </defs>
+  <rect x="0.6" y="0.6" width="358.8" height="162.8" rx="14" fill="url(#panel)" stroke="#30455d"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" fill="#edf4ff" font-size="16">
+    <text x="19" y="34" font-size="17" font-weight="650">Complete rows kept</text>
+    <text x="341" y="33" fill="#aabdd2" font-size="11" font-weight="650" letter-spacing="1.5" text-anchor="end">TEST DATA</text>
+    <text x="19" y="69">Without the row rule</text>
+    <text x="19" y="121">With the row rule</text>
+    <g text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#adbed2">
+      <text x="341" y="69"><tspan fill="#ffd083">65</tspan> / 151</text>
+      <text x="341" y="121"><tspan fill="#55e7c8">151</tspan> / 151</text>
+    </g>
+  </g>
+  <rect x="19" y="80" width="322" height="11" rx="5.5" fill="#2e3c51"/>
+  <rect x="19" y="80" width="138.61" height="11" rx="5.5" fill="#ffca78"/>
+  <rect x="19" y="132" width="322" height="11" rx="5.5" fill="url(#teal)"/>
+</svg>

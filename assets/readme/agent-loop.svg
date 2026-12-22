@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="238" viewBox="0 0 846 238" role="img" aria-labelledby="title desc">
+  <title id="title">AI Solution Developer</title>
+  <desc id="desc">I built and run a team of AI agents. One brief goes to several workers. Their changes come back for review and independent verification before they ship.</desc>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <defs>
+      <linearGradient id="night" x1="0" y1="0" x2=".95" y2=".55"><stop stop-color="#0c1220"/><stop offset=".75" stop-color="#111e2b"/><stop offset="1" stop-color="#0b252d"/></linearGradient>
+      <radialGradient id="halo"><stop stop-color="#43eac1" stop-opacity=".22"/><stop offset="1" stop-color="#43eac1" stop-opacity="0"/></radialGradient>
+      <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="1" r=".8" fill="#809dc1" opacity=".24"/></pattern>
+    </defs>
+    <style>
+      .pulse,.glint {opacity:0}
+      @media (prefers-reduced-motion: no-preference) {
+        .pulse {stroke-dasharray:55 1100;stroke-dashoffset:55;animation:trace 1.25s ease-in-out both}
+        .glint {animation:shine .76s ease-in-out both}
+        .send {animation-delay:.05s}
+        .half {animation-delay:.58s}
+        .join {animation-delay:1.10s}
+        .check {animation-delay:2.10s;animation-duration:.97s}
+        .done {animation-delay:2.85s;animation-duration:.97s}
+        .first {animation-delay:1.87s}
+        .second {animation-delay:2.64s}
+        .end {animation-delay:3.51s}
+      }
+      @keyframes trace {0%{stroke-dashoffset:55;opacity:0}10%,90%{opacity:1}100%{stroke-dashoffset:-1000;opacity:0}}
+      @keyframes shine {0%,100%{opacity:0}40%{opacity:.85}}
+    </style>
+    <rect x=".6" y=".6" width="844.8" height="236.8" rx="18" fill="url(#night)" stroke="#2a3b51" stroke-width="1.2"/>
+    <rect x="409" y="10" width="428" height="214" rx="15" fill="url(#grid)"/>
+    <text x="31" y="47" font-size="13.5" fill="#4ed9bf" font-weight="700" text-anchor="start" letter-spacing="2.1">AI SOLUTION DEVELOPER</text>
+    <text x="30" y="94" font-size="39" fill="#f2f6fc" font-weight="700" text-anchor="start" letter-spacing="-1.2">I built and run a</text>
+    <text x="30" y="139" font-size="39" fill="#f2f6fc" font-weight="700" text-anchor="start" letter-spacing="-1.2">team of</text>
+    <text x="171" y="139" font-size="39" fill="#4ed9bf" font-weight="700" text-anchor="start" letter-spacing="-1.2">AI agents.</text>
+    <text x="32" y="181" font-size="16.5" fill="#bccbdc" font-weight="490" text-anchor="start" letter-spacing="0">Product · Engineering · Marketing</text>
+    <text x="32" y="204" font-size="16.5" fill="#bccbdc" font-weight="490" text-anchor="start" letter-spacing="0">Content · Operations</text>
+    <circle cx="452" cy="107" r="48" fill="url(#halo)" opacity="0.46"/>
+    <circle cx="801" cy="107" r="65" fill="url(#halo)" opacity="0.9"/>
+    <path d="M452 107C490 107 504 56 547 56" fill="none" stroke="#526d8c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path class="pulse send" d="M452 107C490 107 504 56 547 56" pathLength="1000" stroke="#93b7ff" stroke-width="4.1" stroke-linecap="round" fill="none"/>
+    <path d="M547 56C590 56 607 107 645 107" fill="none" stroke="#526d8c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path class="pulse join" d="M547 56C590 56 607 107 645 107" pathLength="1000" stroke="#4ed9bf" stroke-width="4.1" stroke-linecap="round" fill="none"/>
+    <path d="M452 107C490 107 504 107 547 107" fill="none" stroke="#526d8c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path class="pulse send" d="M452 107C490 107 504 107 547 107" pathLength="1000" stroke="#93b7ff" stroke-width="4.1" stroke-linecap="round" fill="none"/>
+    <path d="M547 107C590 107 607 107 645 107" fill="none" stroke="#526d8c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path class="pulse join" d="M547 107C590 107 607 107 645 107" pathLength="1000" stroke="#4ed9bf" stroke-width="4.1" stroke-linecap="round" fill="none"/>
+    <path d="M452 107C490 107 504 158 547 158" fill="none" stroke="#526d8c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path class="pulse send" d="M452 107C490 107 504 158 547 158" pathLength="1000" stroke="#93b7ff" stroke-width="4.1" stroke-linecap="round" fill="none"/>
+    <path d="M547 158C590 158 607 107 645 107" fill="none" stroke="#526d8c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path class="pulse join" d="M547 158C590 158 607 107 645 107" pathLength="1000" stroke="#4ed9bf" stroke-width="4.1" stroke-linecap="round" fill="none"/>
+    <path d="M645 107H724" fill="none" stroke="#3d8e97" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path class="pulse check" d="M645 107H724" pathLength="1000" stroke="#4ed9bf" stroke-width="4.1" stroke-linecap="round" fill="none"/>
+    <path d="M724 107H801" fill="none" stroke="#3d8e97" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path class="pulse done" d="M724 107H801" pathLength="1000" stroke="#4ed9bf" stroke-width="4.1" stroke-linecap="round" fill="none"/>
+    <g transform="translate(547 56)"><rect x="-17" y="-13" width="34" height="26" rx="7" fill="#14253b" stroke="#6684a5" stroke-width="1.5"/><path d="M-8 -3H7M-8 3H2" fill="none" stroke="#93b7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><rect class="glint half" x="-17" y="-13" width="34" height="26" rx="7" stroke="#adccff" stroke-width="2.5" fill="#5896ef" fill-opacity=".24"/></g>
+    <g transform="translate(547 107)"><rect x="-17" y="-13" width="34" height="26" rx="7" fill="#14253b" stroke="#6684a5" stroke-width="1.5"/><path d="M-8 -3H7M-8 3H2" fill="none" stroke="#93b7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><rect class="glint half" x="-17" y="-13" width="34" height="26" rx="7" stroke="#adccff" stroke-width="2.5" fill="#5896ef" fill-opacity=".24"/></g>
+    <g transform="translate(547 158)"><rect x="-17" y="-13" width="34" height="26" rx="7" fill="#14253b" stroke="#6684a5" stroke-width="1.5"/><path d="M-8 -3H7M-8 3H2" fill="none" stroke="#93b7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><rect class="glint half" x="-17" y="-13" width="34" height="26" rx="7" stroke="#adccff" stroke-width="2.5" fill="#5896ef" fill-opacity=".24"/></g>
+    <g transform="translate(452 107)"><circle r="14" fill="#102035" stroke="#93b7ff" stroke-width="2.4"/><circle r="5" fill="#93b7ff"/></g>
+    <g transform="translate(645 107)"><circle r="14" fill="#102035" stroke="#73d4ee" stroke-width="2.4"/><path d="M-6 0l4 4L6 -5" fill="none" stroke="#73d4ee" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/><circle class="glint first" r="19" stroke="#73d4ee" stroke-width="2.3" fill="#73d4ee" fill-opacity=".18"/></g>
+    <g transform="translate(724 107)"><circle r="14" fill="#102035" stroke="#4ed9bf" stroke-width="2.4"/><path d="M-6 0l4 4L6 -5" fill="none" stroke="#4ed9bf" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/><circle class="glint second" r="19" stroke="#4ed9bf" stroke-width="2.3" fill="#4ed9bf" fill-opacity=".18"/></g>
+    <g transform="translate(801 107)"><circle r="14" fill="#4ed9bf" stroke="#4ed9bf" stroke-width="2.4"/><path d="M-6 0H6M1 -5l5 5-5 5" fill="none" stroke="#0e2b32" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/><circle class="glint end" r="19" stroke="#4ed9bf" stroke-width="2.3" fill="#4ed9bf" fill-opacity=".18"/></g>
+    <text x="452" y="205" font-size="14.8" fill="#bccbdc" font-weight="610" text-anchor="middle" letter-spacing="0">Brief</text>
+    <text x="547" y="205" font-size="14.8" fill="#bccbdc" font-weight="610" text-anchor="middle" letter-spacing="0">Agents</text>
+    <text x="645" y="205" font-size="14.8" fill="#bccbdc" font-weight="610" text-anchor="middle" letter-spacing="0">Review</text>
+    <text x="724" y="205" font-size="14.8" fill="#bccbdc" font-weight="610" text-anchor="middle" letter-spacing="0">Verify</text>
+    <text x="801" y="205" font-size="14.8" fill="#bccbdc" font-weight="610" text-anchor="middle" letter-spacing="0">Ship</text>
+  </g>
+</svg>

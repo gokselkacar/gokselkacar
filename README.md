@@ -1,0 +1,152 @@
+<p>
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/agent-loop-small.svg">
+  <img src="./assets/readme/agent-loop.svg" width="100%" alt="I built and run a team of AI agents. One brief goes to several workers. Their changes come back for review and independent verification before they ship.">
+</picture>
+</p>
+
+**[Try 4 workflow demos](https://gokselkacar.github.io/how-i-work/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](#selected-work)**
+
+I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies I work on [four products](#selected-work) across web, mobile and cloud. I start with what users and the business need, then work out what to build and how to test it.
+
+I work mainly with Claude Code and Codex. I built my workflow over months of daily use on real products and still change it as I learn. The agents do most of the hands-on work, from writing code and marketing copy to editing product films. I plan the work, then check the agents' reviews and the result before release.
+
+<a href="https://www.linkedin.com/in/gokselkacaroglu/"><img src="./assets/readme/pill-linkedin.webp" height="30" alt="LinkedIn"></a>
+<a href="mailto:goksel.kacar@hotmail.com"><img src="./assets/readme/pill-email.webp" height="30" alt="Email"></a>
+<a href="https://github.com/gokselkacar/how-i-work"><img src="./assets/readme/pill-method.webp" height="30" alt="How I work"></a>
+
+## What I do
+
+<p>
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/responsibilities-small.svg">
+  <img src="./assets/readme/responsibilities.svg" width="100%" alt="Product strategy. I work out what to build and why, then turn needs into requirements, user journeys and acceptance criteria. Software delivery. I plan the work, split it between agents and check their reviews. A separate agent verifies each change before it merges. Marketing and content. I set the message and the voice. Agents draft site copy, product pages and case studies. I edit them. Video and images. Agents record product films from the real product and edit them as code. I direct them and review each cut. Documents and decisions. Agents research the options and write specs, policies and decision briefs. I read them and decide. Operations. Agents handle releases, monitoring, costs and trackers under rules I wrote. Production changes wait for my approval.">
+</picture>
+</p>
+
+My background is in data analysis, business, marketing and e-commerce. I enjoy connecting the business and technical sides of a problem and explaining the trade-offs in plain language.
+
+## Can an agent find the last decision?
+
+My search tool once missed a decision that was still in the file. It had cut off a long table at 6,000 characters. In the public version, a new rule reads each dated row separately.
+
+<p>
+<a href="https://gokselkacar.github.io/how-i-work/decision-rows/">
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/decision-rows-small.svg">
+  <img src="./assets/readme/decision-rows.svg" width="100%" alt="Complete rows kept in an invented decision table. Without the row rule, 65 of 151. With it, 151 of 151.">
+</picture>
+</a>
+</p>
+
+In a local test of the public code with 151 invented decisions, the same search went from no match to finding the last decision on line 155. The public version now also updates the index when I change the rule, even if the file stays the same. My installed tool stayed unchanged during this test.
+
+**[Explore the 151 rows](https://gokselkacar.github.io/how-i-work/decision-rows/)** · [Run the example](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#run-the-example) · [Read the fix](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#what-failed) · [See the test](https://github.com/gokselkacar/how-i-work/blob/main/tools/decision-search/tests/test_decision_search.py#L67-L81)
+
+## How I work
+
+I used to repeat the same approval in several chats. Now one coordinator records what I approved. I built two commands, `decisions` and [`recall`](#can-an-agent-find-the-last-decision), so the next agent can find it. I also use a [local model](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) to find earlier decisions by meaning, even when the wording is different.
+
+Early on I kept fixing the same kinds of mistakes. These five rules came out of those fixes. I keep my instructions in plain text so I can reuse them with different coding agents.
+
+My review and approval rules can vary by repository and environment.
+
+<p>
+<a href="https://github.com/gokselkacar/how-i-work">
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/workflow-small.svg">
+  <img src="./assets/readme/workflow.svg" width="100%" alt="One coordinator, many workers. One session hands out bounded tasks. Only it may merge or deploy. Review by risk. Each change gets a tier from its files. Higher tiers get two different models. Independent verification. An agent who didn&#x27;t write or fix the change tests the exact commit. Written authority. Agents run the dev environment. Staging and production wait for me. Decisions on record. Agents search what I already decided before they recommend anything.">
+</picture>
+</a>
+</p>
+
+The full set, with the templates I use, is in [how-i-work](https://github.com/gokselkacar/how-i-work).
+
+**[Try the review](https://gokselkacar.github.io/how-i-work/review/)** · [Follow one change](https://github.com/gokselkacar/how-i-work/blob/main/docs/08-worked-example.md) · [Review rules](https://github.com/gokselkacar/how-i-work/blob/main/docs/02-review-and-merge.md) · [Templates](https://github.com/gokselkacar/how-i-work#templates)
+
+<details>
+<summary>My setup in November 2026</summary>
+
+I wrote 12 skills for recurring jobs. I used 12 worker profiles, each with a fixed model, effort and tool set. The files a change touched determined which of three review tiers it received. Every repository shared one delivery specification.
+
+[How I divided the work](https://github.com/gokselkacar/how-i-work/blob/main/docs/01-operating-model.md)
+
+</details>
+
+## Where I do this now
+
+I am an AI Solution Developer at StartNew Technologies, where I have worked since October 2025. We have a career-readiness platform, an events platform, a boat marketplace and a company website. I work on product requirements, user journeys and delivery with AI coding agents. I also worked on the AI-assisted curation of assessment questions. StartNew Technologies owns these products.
+
+**These figures are from November 2026.**
+
+<p>
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/numbers-small.svg">
+  <img src="./assets/readme/figures.svg" width="100%" alt="2,000+ merged pull requests since March 2026. 4 products across web, mobile and cloud. 10,000+ assessment questions curated with AI-assisted checks. 2 agent platforms, each reviewing the other’s work.">
+</picture>
+</p>
+
+The pull request count covers work across the four products in private repositories. It doesn't measure revenue, productivity or how much code any one person wrote.
+
+That day-to-day activity is under my work account, [START-Canada](https://github.com/START-Canada), in private repositories.
+
+## Selected work
+
+Work for StartNew Technologies and my own projects. StartNew Technologies owns the START products. The source is private, so each product card opens a public case study in [selected-products](https://github.com/gokselkacar/selected-products).
+
+<p align="center">
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-employability-score-application.md"><img src="./assets/readme/case-career-platform.svg" width="352" alt="Career-readiness platform. START Employability Score Platform. Role-based assessments, an employability score and AI career tools, with branded portals for colleges. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-jobs-career-readiness-events-platform.md"><img src="./assets/readme/case-events-platform.svg" width="352" alt="Events and workshops platform. START Jobs. Find a bootcamp or workshop, register and get a calendar invite. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-yachts-project.md"><img src="./assets/readme/case-marketplace.svg" width="352" alt="Boat and yacht marketplace. Start Yachts. Listing discovery, detail pages and contact workflows for boat buyers. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-canada-marketing-site.md"><img src="./assets/readme/case-marketing-site.svg" width="352" alt="Company and product website. START Canada. Pages for each audience, product films and contact routing. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/options-master.md"><img src="./assets/readme/case-research-tool.svg" width="352" alt="Options research journal. Options Master. Quote lookup, evidence capture, scenario review and a paper journal. It places no trades. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/seed-jewelry.md"><img src="./assets/readme/case-concept.svg" width="352" alt="Ring configurator. Seed Jewelry. A biodegradable jewelry concept with a ring configurator and a planting map. Read case study."></a>
+<a href="https://startnew.ca/platform/start-coach"><img src="./assets/readme/case-films.svg" width="352" alt="Product films. START Coach and platform films. I directed the films. Agents recorded them from the real product on a demo account and edited each cut as code. Watch film."></a>
+<a href="https://github.com/gokselkacar/how-i-work"><img src="./assets/readme/case-method.svg" width="352" alt="How I work. Public repository. The operating model, review rules and templates behind everything on this page. Read guide."></a>
+</p>
+
+[All six case studies](https://github.com/gokselkacar/selected-products) · [Product sites and technologies](https://github.com/gokselkacar/selected-products#technologies-by-product) · [Film notes](https://github.com/gokselkacar/selected-products/blob/main/products/start-canada-marketing-site.md#product-films) · [Data projects](https://github.com/gokselkacar/portfolio)
+
+## What I learned setting this up
+
+Most of this came from running agents every day on real products and fixing what broke.
+
+- Agents need written limits. For each environment there is a short list of what they may do alone and what waits for me.
+- The agent that writes a change should not be the one that says it works. A second check was my cheapest improvement.
+- Review effort follows risk. Documentation changes get a light review, and risky parts of the code get more.
+- Parallel agents multiply whatever process you already have, good or bad.
+- The same habits carry over to copy, films and documents. A draft is still a draft until I have read it.
+
+[The order I would set it up in again](https://github.com/gokselkacar/how-i-work/blob/main/docs/07-where-to-start.md)
+
+<details>
+<summary>Tools and models I use</summary>
+
+I’ve used open-weight models with different tools. I also run agents on Linux. For decision search, I use Qwen3 Embedding locally through Ollama.
+
+| Area | Context |
+| --- | --- |
+| Product and UX | Requirements analysis, stakeholder communication, user journeys, A/B testing, Jira |
+| AI-assisted delivery | Agent instructions and skills, model selection, review and verification |
+| Web, mobile and cloud | Next.js, React, React Native, Expo, TypeScript, AWS, PostgreSQL, REST and GraphQL |
+| Content and media | Remotion, scripted browser recording, ffmpeg |
+| Data and analytics | Python, SQL, R, Google BigQuery, Tableau, Power BI |
+
+</details>
+
+<details>
+<summary>Earlier data work</summary>
+
+My [portfolio](https://github.com/gokselkacar/portfolio) holds independent analyses and notebooks from before my product role.
+
+- [MSU Library button-label analysis](https://github.com/gokselkacar/portfolio/tree/main/AB_Testing_Project_Chi_Square_Test): compared click-through data for five navigation labels with chi-square tests and made a follow-up UX recommendation.
+- [K-means customer segmentation](https://github.com/gokselkacar/portfolio/tree/main/Customer%20Segmentation%20Using%20the%20K-means%20Algorithm%20for%20Targeted%20Marketing%20Strategies): explored the Mall Customers dataset, compared customer groups and proposed marketing hypotheses.
+- [Bidding strategy A/B analysis](https://github.com/gokselkacar/portfolio/tree/main/AB_Testing_Project_Two_Sample_T_Test)
+- [E-commerce ratings and review analysis](https://github.com/gokselkacar/portfolio/tree/main/Amazon_Rating_Products_Sorting_Reviews)
+- [Customer segmentation analysis](https://github.com/gokselkacar/portfolio/tree/main/Customer_Segmentation_Process)
+- [Customer lifetime value modeling](https://github.com/gokselkacar/portfolio/tree/main/Customer_Lifetime_Value_Prediction)
+- [Relational music catalog](https://github.com/gokselkacar/portfolio/tree/main/Music_Library_Database)
+- [QuickR package](https://github.com/gokselkacar/portfolio/tree/main/QuickR%20Package)
+- [Stock price forecasting exploration](https://github.com/gokselkacar/portfolio/tree/main/Stock%20Price%20Prediction%20Tool)
+
+</details>
