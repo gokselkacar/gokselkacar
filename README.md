@@ -123,14 +123,15 @@ Most of this came from running agents every day on real products and fixing what
 
 ## Tools and models I use
 
-I work mainly with Claude Code and Codex. I also run agents on Linux. In December 2026, I compared local and hosted models on the same fictional cases.
+**Coding and review.** I split tasks between agents in Claude Code and Codex. A separate agent verifies each change. I’ve also used Cursor, Antigravity and OpenCode.
 
-| What I use | How I use it |
-| --- | --- |
-| [Qwen3 Embedding and Ollama](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) | I search past decisions by meaning on my computer. |
-| [Qwen4 and Gemma 4](https://gokselkacar.github.io/how-i-work/local-models/) | I ran both on my Mac. Given the same search results, Qwen4 chose the right action and sources on 36 of 40 questions. Gemma did so on 27. |
-| [DeepSeek and GLM](https://gokselkacar.github.io/how-i-work/comparison/) | I used OpenRouter to test two hosted open-weight models against local Qwen4. I kept unfinished replies in the results. |
-| [n8n](https://github.com/gokselkacar/bilingual-ai-returns-desk/blob/main/docs/workflow.md) | In Returns Desk, I used it to route requests, retry failed steps and wait for a person to review a reply. |
+**Local agents and search.** I run Hermes with open-weight models on Linux. On my Mac, I use [Qwen3 Embedding through Ollama](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) to find earlier decisions even when the wording changes.
+
+**Workflow automation.** In Returns Desk, I use [n8n](https://github.com/gokselkacar/bilingual-ai-returns-desk/blob/main/docs/workflow.md) to route return requests, retry failed steps and pause for a person to review a reply.
+
+**Browser testing and video.** I use Playwright to replay a product guide in the browser and FFmpeg to make [clips I can compare side by side](https://gokselkacar.github.io/how-i-work/guide-checker/).
+
+**Model evaluation.** I tested [Qwen and Gemma on my Mac](https://gokselkacar.github.io/how-i-work/local-models/) and [DeepSeek and GLM through OpenRouter](https://gokselkacar.github.io/how-i-work/comparison/). I used the same fictional cases to check product claims and review customer replies.
 
 <details>
 <summary>Product, engineering, media and data tools</summary>
