@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-**[Try 4 workflow demos](https://gokselkacar.github.io/how-i-work/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](#selected-work)**
+**[Try my AI projects](https://gokselkacar.github.io/how-i-work/)** · **[Compare models](https://gokselkacar.github.io/how-i-work/comparison/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](#selected-work)**
 
 I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies we're developing [four products](#selected-work) across web, mobile and cloud, and I lead the day-to-day product and development work. I turn business needs into requirements, design the user journeys, direct the AI agents and check the results.
 
@@ -26,6 +26,17 @@ I work mainly with Claude Code and Codex. I built my workflow over months of dai
 
 My background is in data analysis, business, marketing and e-commerce. I enjoy connecting the business and technical sides of a problem and explaining the trade-offs in plain language.
 
+## AI projects
+
+I use fictional cases to test where an agent needs help. Each demo lets you check the evidence yourself.
+
+| Project | Try it |
+| --- | --- |
+| [AI Product Guide Checker](https://github.com/gokselkacar/ai-product-guide-checker) | [Find the wrong row in two identical-looking reports.](https://gokselkacar.github.io/how-i-work/guide-checker/) |
+| [Bilingual AI Returns Desk](https://github.com/gokselkacar/bilingual-ai-returns-desk) | [Choose which English or Turkish request needs a person.](https://gokselkacar.github.io/how-i-work/returns-desk/) |
+| [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) | [Check why a model flagged a desk lamp listing.](https://gokselkacar.github.io/how-i-work/private-vs-hosted/) |
+| [Recall](https://github.com/gokselkacar/how-i-work/tree/main/tools/recall-evaluation) | [Change an order date to see which rule applies.](https://gokselkacar.github.io/how-i-work/recall/) |
+
 ## Can an agent find the last decision?
 
 My search tool once missed a decision that was still in the file. It had cut off a long table at 6,000 characters. In the public version, a new rule reads each dated row separately.
@@ -45,33 +56,24 @@ In a local test of the public code with 151 invented decisions, the same search 
 
 ## How I work
 
-I used to repeat the same approval in several chats. Now one coordinator records what I approved. I built two commands, `decisions` and [`recall`](#can-an-agent-find-the-last-decision), so the next agent can find it. I also use a [local model](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) to find earlier decisions by meaning, even when the wording is different.
+I used to repeat the same approval in several chats. Now one coordinator records it. I built two search commands so the next agent can check my instructions before it acts. [`decisions`](https://gokselkacar.github.io/how-i-work/commands/#decisions) finds what I approved. [`recall`](https://gokselkacar.github.io/how-i-work/commands/#recall) also searches trackers, notes and earlier reports. A [local model](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) helps when the wording changes.
 
-Early on I kept fixing the same kinds of mistakes. These five rules came out of those fixes. I keep my instructions in plain text so I can reuse them with different coding agents.
-
-My review and approval rules can vary by repository and environment.
+I keep my instructions in plain text so I can reuse them with different coding agents. Review and approval rules vary by repository and environment.
 
 <p>
 <a href="https://github.com/gokselkacar/how-i-work">
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/workflow-small.svg">
-  <img src="./assets/readme/workflow.svg" width="100%" alt="One coordinator, many workers. One session hands out bounded tasks. Only it may merge or deploy. Review by risk. Each change gets a tier from its files. Higher tiers get two different models. Independent verification. An agent who didn&#x27;t write or fix the change tests the exact commit. Written authority. Agents get different permissions in each environment. High-risk steps need a person. Decisions on record. Agents search what I already decided before they recommend anything.">
+  <img src="./assets/readme/workflow.svg" width="100%" alt="One coordinator, many workers. One session hands out bounded tasks. Only it may merge or deploy. Review by risk. Each change gets a tier from its files. The top tier uses two models. Independent verification. An agent who didn&#x27;t write or fix the change tests the exact commit. Written authority. Agents get different permissions in each environment. High-risk steps need a person. Decisions on record. Agents search what I already decided before they recommend anything.">
 </picture>
 </a>
 </p>
 
-The full set, with the templates I use, is in [how-i-work](https://github.com/gokselkacar/how-i-work).
+In November 2026, I used [12 worker profiles](https://github.com/gokselkacar/how-i-work/blob/main/docs/01-operating-model.md#how-i-assigned-the-work). Each set the model, reasoning effort and tools an agent could use. The coordinator picked a profile for each task.
 
-**[Try the review](https://gokselkacar.github.io/how-i-work/review/)** · [Follow one change](https://github.com/gokselkacar/how-i-work/blob/main/docs/08-worked-example.md) · [Review rules](https://github.com/gokselkacar/how-i-work/blob/main/docs/02-review-and-merge.md) · [Templates](https://github.com/gokselkacar/how-i-work#templates)
+The files an agent changed determined which of [three review tiers](https://github.com/gokselkacar/how-i-work/blob/main/docs/02-review-and-merge.md#review-by-risk) applied. A documentation edit needed automated checks and a separate agent to verify it. A database migration also needed reviews from two different models.
 
-<details>
-<summary>My setup in November 2026</summary>
-
-I wrote and adapted skills for recurring jobs. I used 12 worker profiles, each with a fixed model, effort and tool set. The files a change touched determined which of three review tiers it received. I used one delivery process for all of it.
-
-[How I divided the work](https://github.com/gokselkacar/how-i-work/blob/main/docs/01-operating-model.md)
-
-</details>
+**[Try both changes](https://gokselkacar.github.io/how-i-work/review/)** · [Follow one change](https://github.com/gokselkacar/how-i-work/blob/main/docs/08-worked-example.md) · [Use the templates](https://github.com/gokselkacar/how-i-work#templates)
 
 ## Where I do this now
 
@@ -119,12 +121,21 @@ Most of this came from running agents every day on real products and fixing what
 
 [The order I would set it up in again](https://github.com/gokselkacar/how-i-work/blob/main/docs/07-where-to-start.md)
 
+## Tools and models I use
+
+I work mainly with Claude Code and Codex. I also run agents on Linux. In December 2026, I compared local and hosted models on the same fictional cases.
+
+| What I use | How I use it |
+| --- | --- |
+| [Qwen3 Embedding and Ollama](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) | I search past decisions by meaning on my computer. |
+| [Qwen4 and Gemma 4](https://gokselkacar.github.io/how-i-work/local-models/) | I ran both on my Mac. Given the same search results, Qwen4 chose the right action and sources on 36 of 40 questions. Gemma did so on 27. |
+| [DeepSeek and GLM](https://gokselkacar.github.io/how-i-work/comparison/) | I used OpenRouter to test two hosted open-weight models against local Qwen4. I kept unfinished replies in the results. |
+| [n8n](https://github.com/gokselkacar/bilingual-ai-returns-desk/blob/main/docs/workflow.md) | In Returns Desk, I used it to route requests, retry failed steps and wait for a person to review a reply. |
+
 <details>
-<summary>Tools and models I use</summary>
+<summary>Product, engineering, media and data tools</summary>
 
-I’ve used open-weight models with different tools. I also run agents on Linux. For decision search, I use Qwen3 Embedding locally through Ollama.
-
-| Area | Context |
+| Area | Tools and skills |
 | --- | --- |
 | Product and UX | Requirements analysis, stakeholder communication, user journeys, A/B testing, Jira |
 | AI-assisted delivery | Agent instructions and skills, model selection, review and verification |
