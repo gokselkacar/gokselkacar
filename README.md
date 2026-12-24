@@ -34,7 +34,7 @@ I use fictional cases to test where an agent needs help. Each demo lets you chec
 | --- | --- |
 | [AI Product Guide Checker](https://github.com/gokselkacar/ai-product-guide-checker) | [Find the wrong row in two identical-looking reports.](https://gokselkacar.github.io/how-i-work/guide-checker/) |
 | [Bilingual AI Returns Desk](https://github.com/gokselkacar/bilingual-ai-returns-desk) | [Choose which English or Turkish request needs a person.](https://gokselkacar.github.io/how-i-work/returns-desk/) |
-| [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) | [Check why a model flagged a desk lamp listing.](https://gokselkacar.github.io/how-i-work/private-vs-hosted/) |
+| [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) | [See why Sol and DeepSeek both scored 16/20.](https://gokselkacar.github.io/how-i-work/listings/) |
 | [Recall](https://github.com/gokselkacar/how-i-work/tree/main/tools/recall-evaluation) | [Change an order date to see which rule applies.](https://gokselkacar.github.io/how-i-work/recall/) |
 
 ## Can an agent find the last decision?
