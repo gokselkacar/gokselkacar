@@ -155,18 +155,18 @@ Most of this came from running agents every day on real products and fixing what
 
 ## Tools and models I use
 
-**I choose one AI agent to lead.** I usually start with Claude in Claude Code. It splits the work and can ask GPT in Codex to write, review or create images. Grok in Cursor gives some changes an extra review, because different models miss different things. The lead agent checks each finding against the code, and a separate agent verifies each change. I approve what ships.
+**One agent leads. The models change with the task.** Instead of opening several coding tools, I work with one lead agent. I tell it what I need and which model suits each part. It starts workers on other models, follows their progress and checks their results. I pick Claude, GPT, Gemini or Grok for each job. Models miss different things, so a different model reviews risky changes. A separate agent checks each change, and I approve each release.
 
 <p>
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/one-lead-agent-small.svg">
-  <img src="./assets/readme/one-lead-agent.svg" width="100%" alt="Me: I set the goal and approve what ships. Lead agent, Claude in Claude Code: Splits the work and checks findings against code. It can call three kinds of helpers. Claude workers: Handle coding, testing and routine work. GPT in Codex: Writes, reviews and creates images. Grok in Cursor: Gives some changes an extra review.">
+  <img src="./assets/readme/one-lead-agent.svg" width="100%" alt="Me: I set the goal and approve each release. Lead agent: Starts workers on other models, follows their progress and checks their results. It hands out three kinds of work. Build: Agents write code and run tests. Review: A different model reviews risky changes. Create: Agents create images, text and videos. I choose Claude, GPT, Gemini or Grok based on the task.">
 </picture>
 </p>
 
-**Choosing a model.** In Claude Code, I use Claude Opus for tough decisions and reviews. I use Claude Sonnet for routine tasks with clear checks. I've also used Cursor, Antigravity and OpenCode.
+**Choosing a model.** I use stronger models for tough decisions and reviews. I use faster ones for routine work with clear checks. I revisit those choices as models improve. I mainly use Claude Code and Codex. I've also used Cursor, Antigravity and OpenCode.
 
-**Connecting tools.** I use MCP to connect AI agents to a browser and to Figma, a design tool. MCP is a standard way for agents to use other tools.
+**Connecting tools.** MCP gives AI agents a standard way to use other tools. I use it to connect agents to a browser and to Figma, a design tool. I used to work in Figma directly. Now I mostly use it through agents.
 
 **Local agents and search.** I run Hermes, an AI agent, on my own Linux server with open-weight and other models. On my Mac, I use [Qwen3 Embedding through Ollama](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) to find earlier decisions even when the wording changes.
 
