@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="204" viewBox="0 0 368 204" role="img" aria-labelledby="title desc">
+  <title id="title">Bilingual AI Returns Desk</title>
+  <desc id="desc">Bilingual AI Returns Desk. Choose which English or Turkish request needs a person. Try the demo.</desc>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <g transform="translate(3 4)"><rect x=".6" y=".6" width="360.8" height="194.8" rx="14" fill="#111a29" stroke="#2a3b51" stroke-width="1.2"/></g>
+    <text x="21" y="31" font-size="12" fill="#4ed9bf" font-weight="680" letter-spacing="1.32">CUSTOMER SERVICE</text>
+    <text x="20" y="60" font-size="20.4" fill="#f2f6fc" font-weight="645" letter-spacing="-0.48">Bilingual AI Returns Desk</text>
+    <text x="20" y="87" font-size="15.8" fill="#bccbdc" font-weight="440" letter-spacing="-0.12">Choose which English or Turkish</text>
+    <text x="20" y="108" font-size="15.8" fill="#bccbdc" font-weight="440" letter-spacing="-0.12">request needs a person.</text>
+    <text x="20" y="173" font-size="13.3" fill="#acbdd1" font-weight="590" letter-spacing="-0.12">Fictional data</text>
+    <rect x="228" y="152" width="118" height="30" rx="15" stroke="#4ed9bf" stroke-opacity=".45" fill="#4ed9bf" fill-opacity=".085"/>
+    <text x="277" y="172" font-size="13.1" fill="#4ed9bf" font-weight="650" text-anchor="middle" letter-spacing="-0.1">Try the demo</text>
+    <path d="M326 167h8m-4-4 4 4-4 4" fill="none" stroke="#4ed9bf" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  </g>
+</svg>

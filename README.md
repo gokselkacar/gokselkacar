@@ -5,9 +5,9 @@
 </picture>
 </p>
 
-**[Try my AI projects](https://gokselkacar.github.io/how-i-work/)** · **[Compare models](https://gokselkacar.github.io/how-i-work/comparison/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](#selected-work)**
+**[Try my AI projects](https://gokselkacar.github.io/how-i-work/)** · **[Compare models](https://gokselkacar.github.io/how-i-work/comparison/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](https://github.com/gokselkacar/selected-products)**
 
-I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies we're developing [four products](#selected-work) across web, mobile and cloud, and I lead the day-to-day product and development work. I turn business needs into requirements, design the user journeys, direct the AI agents and check the results.
+I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies we're developing [four products](#products-i-work-on) across web, mobile and cloud, and I lead the day-to-day product and development work. I turn business needs into requirements, design the user journeys, direct the AI agents and check the results.
 
 I work mainly with Claude Code and Codex. I built my workflow over months of daily use on real products and still change it as I learn. The agents do most of the hands-on work, from writing code and marketing copy to editing product films. I plan the work, check the agents' reviews and make sure each change meets the requirements.
 
@@ -25,34 +25,6 @@ I work mainly with Claude Code and Codex. I built my workflow over months of dai
 </p>
 
 My background is in data analysis, business, marketing and e-commerce. I enjoy connecting the business and technical sides of a problem and explaining the trade-offs in plain language.
-
-## AI projects
-
-I use fictional cases to test where an agent needs help. Each demo lets you check the evidence yourself.
-
-| Project | Try it |
-| --- | --- |
-| [AI Product Guide Checker](https://github.com/gokselkacar/ai-product-guide-checker) | [Find the wrong row in two identical-looking reports.](https://gokselkacar.github.io/how-i-work/guide-checker/) |
-| [Bilingual AI Returns Desk](https://github.com/gokselkacar/bilingual-ai-returns-desk) | [Choose which English or Turkish request needs a person.](https://gokselkacar.github.io/how-i-work/returns-desk/) |
-| [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) | [See why Sol and DeepSeek both scored 16/20.](https://gokselkacar.github.io/how-i-work/listings/) |
-| [Recall](https://github.com/gokselkacar/how-i-work/tree/main/tools/recall-evaluation) | [Change an order date to see which rule applies.](https://gokselkacar.github.io/how-i-work/recall/) |
-
-## Can an agent find the last decision?
-
-My search tool once missed a decision that was still in the file. It had cut off a long table at 6,000 characters. In the public version, a new rule reads each dated row separately.
-
-<p>
-<a href="https://gokselkacar.github.io/how-i-work/decision-rows/">
-<picture>
-  <source media="(max-width: 720px)" srcset="./assets/readme/decision-rows-small.svg">
-  <img src="./assets/readme/decision-rows.svg" width="100%" alt="Complete rows kept in an invented decision table. Without the row rule, 65 of 151. With it, 151 of 151.">
-</picture>
-</a>
-</p>
-
-In a local test of the public code with 151 invented decisions, the same search went from no match to finding the last decision on line 155. The public version now also updates the index when I change the rule, even if the file stays the same. My installed tool stayed unchanged during this test.
-
-**[Explore the 151 rows](https://gokselkacar.github.io/how-i-work/decision-rows/)** · [Run the example](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#run-the-example) · [Read the fix](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#what-failed) · [See the test](https://github.com/gokselkacar/how-i-work/blob/main/tools/decision-search/tests/test_decision_search.py#L67-L81)
 
 ## How I work
 
@@ -75,7 +47,33 @@ The files an agent changed determined which of [three review tiers](https://gith
 
 **[Try both changes](https://gokselkacar.github.io/how-i-work/review/)** · [Follow one change](https://github.com/gokselkacar/how-i-work/blob/main/docs/08-worked-example.md) · [Use the templates](https://github.com/gokselkacar/how-i-work#templates)
 
-## Where I do this now
+<p align="center">
+<a href="https://github.com/gokselkacar/how-i-work">
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/how-i-work-guide-small.webp">
+  <img src="./assets/readme/how-i-work-guide.webp" width="708" alt="How I work. The operating model, review rules and templates behind everything on this page. Read guide.">
+</picture>
+</a>
+</p>
+
+### Can an agent find the last decision?
+
+My search tool once missed a decision that was still in the file. It had cut off a long table at 6,000 characters. In the public version, a new rule reads each dated row separately.
+
+<p>
+<a href="https://gokselkacar.github.io/how-i-work/decision-rows/">
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/decision-rows-small.svg">
+  <img src="./assets/readme/decision-rows.svg" width="100%" alt="Complete rows kept in an invented decision table. Without the row rule, 65 of 151. With it, 151 of 151.">
+</picture>
+</a>
+</p>
+
+In a local test of the public code with 151 invented decisions, the same search went from no match to finding the last decision on line 155. The public version now also updates the index when I change the rule, even if the file stays the same. My installed tool stayed unchanged during this test.
+
+**[Explore the 151 rows](https://gokselkacar.github.io/how-i-work/decision-rows/)** · [Run the example](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#run-the-example) · [Read the fix](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#what-failed) · [See the test](https://github.com/gokselkacar/how-i-work/blob/main/tools/decision-search/tests/test_decision_search.py#L67-L81)
+
+## My work at StartNew Technologies
 
 I have worked at StartNew Technologies as an AI Solution Developer since October 2025. I lead the day-to-day product and development work on the company's career-readiness platform, events platform, boat marketplace and website. I set up and run the AI agent workflow we use to build and operate them. I also directed the AI-assisted curation of assessment questions.
 
@@ -92,24 +90,58 @@ The pull request count covers work across the four products in private repositor
 
 That day-to-day activity is under my work account, [START-Canada](https://github.com/START-Canada), in private repositories.
 
-## Selected work
+### Products I work on
 
-Work for StartNew Technologies and my own projects. StartNew Technologies owns the START products. The source is private, so each product card opens a public case study in [selected-products](https://github.com/gokselkacar/selected-products).
+StartNew Technologies owns the START products. The code is private, so each product card opens a public case study.
 
 <p align="center">
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-employability-score-application.md"><img src="./assets/readme/case-career-platform.svg" width="352" alt="Career-readiness platform. START Employability Score Platform. Role-based assessments, an employability score and AI career tools, with branded portals for colleges. Read case study."></a>
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-jobs-career-readiness-events-platform.md"><img src="./assets/readme/case-events-platform.svg" width="352" alt="Events and workshops platform. START Jobs. Find a bootcamp or workshop, register and get a calendar invite. Read case study."></a>
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-yachts-project.md"><img src="./assets/readme/case-marketplace.svg" width="352" alt="Boat and yacht marketplace. Start Yachts. Listing discovery, detail pages and contact workflows for boat buyers. Read case study."></a>
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-canada-marketing-site.md"><img src="./assets/readme/case-marketing-site.svg" width="352" alt="Company and product website. START Canada. Pages for each audience, product films and contact routing. Read case study."></a>
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/options-master.md"><img src="./assets/readme/case-research-tool.svg" width="352" alt="Options research journal. Options Master. Quote lookup, evidence capture, scenario review and a paper journal. It places no trades. Read case study."></a>
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/seed-jewelry.md"><img src="./assets/readme/case-concept.svg" width="352" alt="Ring configurator. Seed Jewelry. A biodegradable jewelry concept with a ring configurator and a planting map. Read case study."></a>
-<a href="https://startnew.ca/platform/start-coach"><img src="./assets/readme/case-films.svg" width="352" alt="Product films. START Coach and platform films. I directed the films. Agents recorded them from the real product on a demo account and edited each cut as code. Watch film."></a>
-<a href="https://github.com/gokselkacar/how-i-work"><img src="./assets/readme/case-method.svg" width="352" alt="How I work. Public repository. The operating model, review rules and templates behind everything on this page. Read guide."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-employability-score-application.md"><img src="./assets/readme/product-career-platform.webp" width="352" alt="Career-readiness platform. START Employability Score Platform. Role-based assessments, an employability score and AI career tools, with branded portals for colleges. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-jobs-career-readiness-events-platform.md"><img src="./assets/readme/product-events-platform.webp" width="352" alt="Events and workshops platform. START Jobs. Find a bootcamp or workshop, register and get a calendar invite. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-yachts-project.md"><img src="./assets/readme/product-marketplace.webp" width="352" alt="Boat and yacht marketplace. Start Yachts. Listing discovery, detail pages and contact workflows for boat buyers. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-canada-marketing-site.md"><img src="./assets/readme/product-marketing-site.webp" width="352" alt="Company and product website. START Canada. Pages for each audience, product films and contact routing. Read case study."></a>
+<a href="https://startnew.ca/platform/start-coach">
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/films-small.webp">
+  <img src="./assets/readme/films.webp" width="708" alt="Product films I directed. AI agents used a demo account to film the real career platform and its AI coach, then edited with code. Watch film.">
+</picture>
+</a>
 </p>
 
-[All six case studies](https://github.com/gokselkacar/selected-products) · [Product sites and technologies](https://github.com/gokselkacar/selected-products#technologies-by-product) · [Film notes](https://github.com/gokselkacar/selected-products/blob/main/products/start-canada-marketing-site.md#product-films) · [Data projects](https://github.com/gokselkacar/portfolio)
+[Product sites and technologies](https://github.com/gokselkacar/selected-products#technologies-by-product) · [Film notes](https://github.com/gokselkacar/selected-products/blob/main/products/start-canada-marketing-site.md#product-films)
 
-## What I learned setting this up
+## Personal projects
+
+### AI projects you can try
+
+I use fictional data to show where AI makes mistakes and how a check can catch them.
+
+<p align="center">
+<a href="https://gokselkacar.github.io/how-i-work/guide-checker/"><img src="./assets/readme/project-guide-checker.svg" width="352" alt="AI Product Guide Checker. Find the wrong row in two identical-looking reports. Try the demo."></a>
+<a href="https://gokselkacar.github.io/how-i-work/returns-desk/"><img src="./assets/readme/project-returns-desk.svg" width="352" alt="Bilingual AI Returns Desk. Choose which English or Turkish request needs a person. Try the demo."></a>
+<a href="https://gokselkacar.github.io/how-i-work/listings/"><img src="./assets/readme/project-private-hosted.svg" width="352" alt="Private vs. Hosted AI. Compare two listings to see which AI models spotted the change. Try the demo."></a>
+<a href="https://gokselkacar.github.io/how-i-work/counted-three-times/"><img src="./assets/readme/project-counted.svg" width="352" alt="Counted Three Times. Pick different orders to see when the AI gets the total wrong. Try the demo."></a>
+<a href="https://gokselkacar.github.io/how-i-work/">
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/more-projects-small.webp">
+  <img src="./assets/readme/more-projects.webp" width="708" alt="All my AI projects. Each project has a demo you can try and a short note on what I found. See all projects.">
+</picture>
+</a>
+</p>
+
+**Code:** [AI Product Guide Checker](https://github.com/gokselkacar/ai-product-guide-checker) · [Bilingual AI Returns Desk](https://github.com/gokselkacar/bilingual-ai-returns-desk) · [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) · [Counted Three Times](https://github.com/gokselkacar/counted-three-times)
+
+### Options journal and ring configurator
+
+I built both with AI coding agents. The journal is for my own research, and the ring website is a demo of an idea.
+
+<p align="center">
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/options-master.md"><img src="./assets/readme/own-options.webp" width="352" alt="Options research journal. Options Master. Quote lookup, evidence capture, scenario review and a paper journal. It places no trades. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/seed-jewelry.md"><img src="./assets/readme/own-ring.webp" width="352" alt="Ring configurator. Seed Jewelry. A biodegradable jewelry concept with a ring configurator and a planting map. Read case study."></a>
+</p>
+
+[All six case studies](https://github.com/gokselkacar/selected-products) · [Data projects](https://github.com/gokselkacar/portfolio)
+
+## What I learned from working with agents
 
 Most of this came from running agents every day on real products and fixing what broke.
 
