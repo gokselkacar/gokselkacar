@@ -135,7 +135,7 @@ I use fictional data to show where AI makes mistakes and how a check can catch t
 I built both with AI coding agents. The journal is for my own research, and the ring website is a demo of an idea.
 
 <p align="center">
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/options-master.md"><img src="./assets/readme/own-options.webp" width="352" alt="Options research journal. Options Master. Quote lookup, evidence capture, scenario review and a paper journal. It places no trades. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/options-master.md"><img src="./assets/readme/own-options.webp" width="352" alt="Options simulator and journal. Options Master. Why did a call lose value when the stock rose? Change volatility and time, then record a paper decision. Read case study."></a>
 <a href="https://github.com/gokselkacar/selected-products/blob/main/products/seed-jewelry.md"><img src="./assets/readme/own-ring.webp" width="352" alt="Ring configurator. Seed Jewelry. A biodegradable jewelry concept with a ring configurator and a planting map. Read case study."></a>
 </p>
 
