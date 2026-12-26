@@ -177,15 +177,16 @@ Most of this came from running agents every day on real products and fixing what
 **Model evaluation.** I tested [Qwen and Gemma on my Mac](https://gokselkacar.github.io/how-i-work/local-models/) and [DeepSeek and GLM through OpenRouter](https://gokselkacar.github.io/how-i-work/comparison/). I used the same fictional cases to check product claims and review customer replies.
 
 <details>
-<summary>Product, engineering, media and data tools</summary>
+<summary>Product, AI, engineering, data and marketing tools</summary>
 
 | Area | Tools and skills |
 | --- | --- |
-| Product and UX | Requirements analysis, stakeholder communication, user journeys, A/B testing, Figma, Jira |
-| AI-assisted delivery | Agent instructions and skills, model selection, review and verification |
+| Product and UX | Requirements analysis, stakeholder communication, user journeys, acceptance criteria, Figma, Jira |
+| AI agents and automation | Agent orchestration, reusable skills, MCP, model testing, local models, n8n |
 | Web, mobile and cloud | Next.js, React, React Native, Expo, TypeScript, AWS, PostgreSQL, REST and GraphQL, Playwright |
+| Data and analytics | Python, SQL, R, BigQuery, Tableau, Power BI, A/B testing |
+| Marketing and e-commerce | Google Ads, Amazon PPC, Google Analytics, conversion optimization |
 | Content and media | Remotion, scripted browser recording, FFmpeg |
-| Data and analytics | Python, SQL, R, Google BigQuery, Tableau, Power BI |
 
 </details>
 
