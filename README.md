@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-**[Try my AI projects](https://gokselkacar.github.io/how-i-work/)** · **[Compare models](https://gokselkacar.github.io/how-i-work/comparison/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](https://github.com/gokselkacar/selected-products)**
+**[Try my AI projects](https://gokselkacar.github.io/)** · **[Compare models](https://gokselkacar.github.io/how-i-work/comparison/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](https://github.com/gokselkacar/selected-products)**
 
 I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies we're developing [four products](#products-i-work-on) across web, mobile and cloud, and I lead the day-to-day product and development work. I turn business needs into requirements, design the user journeys, direct the AI agents and check the results.
 
@@ -120,7 +120,7 @@ I use fictional data to show where AI makes mistakes and how a check can catch t
 <a href="https://gokselkacar.github.io/how-i-work/returns-desk/"><img src="./assets/readme/project-returns-desk.svg" width="352" alt="Bilingual AI Returns Desk. Choose which English or Turkish request needs a person. Try the demo."></a>
 <a href="https://gokselkacar.github.io/how-i-work/listings/"><img src="./assets/readme/project-private-hosted.svg" width="352" alt="Private vs. Hosted AI. Compare two listings to see which AI models spotted the change. Try the demo."></a>
 <a href="https://gokselkacar.github.io/how-i-work/counted-three-times/"><img src="./assets/readme/project-counted.svg" width="352" alt="Counted Three Times. Pick different orders to see when the AI gets the total wrong. Try the demo."></a>
-<a href="https://gokselkacar.github.io/how-i-work/">
+<a href="https://gokselkacar.github.io/">
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/more-projects-small.webp">
   <img src="./assets/readme/more-projects.webp" width="708" alt="All my AI projects. Each project has a demo you can try and a short note on what I found. See all projects.">
