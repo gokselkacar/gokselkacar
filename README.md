@@ -155,16 +155,16 @@ Most of this came from running agents every day on real products and fixing what
 
 ## Tools and models I use
 
-**One agent leads. The models change with the task.** Instead of opening several coding tools, I work with one lead agent. I tell it what I need and which model suits each part. It starts workers on other models, follows their progress and checks their results. I pick Claude, GPT, Gemini or Grok for each job. Models miss different things, so a different model reviews risky changes. A separate agent checks each change, and I approve each release.
+**One agent leads. I choose the models for each task.** Instead of opening several coding tools, I work with one lead agent, mainly in Claude Code or Codex. It starts workers on other models, follows their progress and checks their results. Models miss different things, so a different model reviews risky changes. A separate agent checks each change, and I approve each release.
 
 <p>
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/readme/one-lead-agent-small.svg">
-  <img src="./assets/readme/one-lead-agent.svg" width="100%" alt="Me: I set the goal and approve each release. Lead agent: Starts workers on other models, follows their progress and checks their results. It hands out three kinds of work. Build: Agents write code and run tests. Review: A different model reviews risky changes. Create: Agents create images, text and videos. I choose Claude, GPT, Gemini or Grok based on the task.">
+  <source media="(max-width: 720px)" srcset="./assets/readme/lead-agent-small.svg">
+  <img src="./assets/readme/lead-agent.svg" width="100%" alt="Me: I set the goal and approve each release. Lead agent: Starts workers on other models, follows their progress and checks their results. It hands out three kinds of work. Build: Agents write code and run tests. Review: A different model reviews risky changes. Create: Agents create images, text and videos. I choose the model for each task: closed, hosted open-weight or local.">
 </picture>
 </p>
 
-**Choosing a model.** I use stronger models for tough decisions and reviews. I use faster ones for routine work with clear checks. I revisit those choices as models improve. I mainly use Claude Code and Codex. I've also used Cursor, Antigravity and OpenCode.
+**Choosing a model.** I choose by the task and by each model's strengths and weaknesses. It can be a closed model, a hosted open-weight model or a local one on my own computer. Models change quickly, so I test them and revisit my choices. I've also used Cursor, Antigravity and OpenCode.
 
 **Connecting tools.** MCP gives AI agents a standard way to use other tools. I use it to connect agents to a browser and to Figma, a design tool. I used to work in Figma directly. Now I mostly use it through agents.
 
