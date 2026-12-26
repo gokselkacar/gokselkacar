@@ -155,9 +155,20 @@ Most of this came from running agents every day on real products and fixing what
 
 ## Tools and models I use
 
-**Coding and review.** I split tasks between agents in Claude Code and Codex. A separate agent verifies each change. I’ve also used Cursor, Antigravity and OpenCode.
+**I choose one AI agent to lead.** I usually start with Claude in Claude Code. It splits the work and can ask GPT in Codex to write, review or create images. Grok in Cursor gives some changes an extra review, because different models miss different things. The lead agent checks each finding against the code, and a separate agent verifies each change. I approve what ships.
 
-**Local agents and search.** I run Hermes with open-weight models on Linux. On my Mac, I use [Qwen3 Embedding through Ollama](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) to find earlier decisions even when the wording changes.
+<p>
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/one-lead-agent-small.svg">
+  <img src="./assets/readme/one-lead-agent.svg" width="100%" alt="Me: I set the goal and approve what ships. Lead agent, Claude in Claude Code: Splits the work and checks findings against code. It can call three kinds of helpers. Claude workers: Handle coding, testing and routine work. GPT in Codex: Writes, reviews and creates images. Grok in Cursor: Gives some changes an extra review.">
+</picture>
+</p>
+
+**Choosing a model.** In Claude Code, I use Claude Opus for tough decisions and reviews. I use Claude Sonnet for routine tasks with clear checks. I've also used Cursor, Antigravity and OpenCode.
+
+**Connecting tools.** I use MCP to connect AI agents to a browser and to Figma, a design tool. MCP is a standard way for agents to use other tools.
+
+**Local agents and search.** I run Hermes, an AI agent, on my own Linux server with open-weight and other models. On my Mac, I use [Qwen3 Embedding through Ollama](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) to find earlier decisions even when the wording changes.
 
 **Workflow automation.** In Returns Desk, I use [n8n](https://github.com/gokselkacar/bilingual-ai-returns-desk/blob/main/docs/workflow.md) to route return requests, retry failed steps and pause for a person to review a reply.
 
@@ -170,10 +181,10 @@ Most of this came from running agents every day on real products and fixing what
 
 | Area | Tools and skills |
 | --- | --- |
-| Product and UX | Requirements analysis, stakeholder communication, user journeys, A/B testing, Jira |
+| Product and UX | Requirements analysis, stakeholder communication, user journeys, A/B testing, Figma, Jira |
 | AI-assisted delivery | Agent instructions and skills, model selection, review and verification |
-| Web, mobile and cloud | Next.js, React, React Native, Expo, TypeScript, AWS, PostgreSQL, REST and GraphQL |
-| Content and media | Remotion, scripted browser recording, ffmpeg |
+| Web, mobile and cloud | Next.js, React, React Native, Expo, TypeScript, AWS, PostgreSQL, REST and GraphQL, Playwright |
+| Content and media | Remotion, scripted browser recording, FFmpeg |
 | Data and analytics | Python, SQL, R, Google BigQuery, Tableau, Power BI |
 
 </details>
@@ -185,12 +196,12 @@ My [portfolio](https://github.com/gokselkacar/portfolio) holds independent analy
 
 - [MSU Library button-label analysis](https://github.com/gokselkacar/portfolio/tree/main/AB_Testing_Project_Chi_Square_Test): compared click-through data for five navigation labels with chi-square tests and made a follow-up UX recommendation.
 - [K-means customer segmentation](https://github.com/gokselkacar/portfolio/tree/main/Customer%20Segmentation%20Using%20the%20K-means%20Algorithm%20for%20Targeted%20Marketing%20Strategies): explored the Mall Customers dataset, compared customer groups and proposed marketing hypotheses.
-- [Bidding strategy A/B analysis](https://github.com/gokselkacar/portfolio/tree/main/AB_Testing_Project_Two_Sample_T_Test)
-- [E-commerce ratings and review analysis](https://github.com/gokselkacar/portfolio/tree/main/Amazon_Rating_Products_Sorting_Reviews)
-- [Customer segmentation analysis](https://github.com/gokselkacar/portfolio/tree/main/Customer_Segmentation_Process)
-- [Customer lifetime value modeling](https://github.com/gokselkacar/portfolio/tree/main/Customer_Lifetime_Value_Prediction)
-- [Relational music catalog](https://github.com/gokselkacar/portfolio/tree/main/Music_Library_Database)
-- [QuickR package](https://github.com/gokselkacar/portfolio/tree/main/QuickR%20Package)
-- [Stock price forecasting exploration](https://github.com/gokselkacar/portfolio/tree/main/Stock%20Price%20Prediction%20Tool)
+- [Bidding strategy A/B analysis](https://github.com/gokselkacar/portfolio/tree/main/AB_Testing_Project_Two_Sample_T_Test): compared purchases under two ad bidding methods and found no clear evidence of a difference (p = 0.35).
+- [E-commerce ratings and review analysis](https://github.com/gokselkacar/portfolio/tree/main/Amazon_Rating_Products_Sorting_Reviews): weighted product ratings by date and used the Wilson method to rank reviews by a cautious estimate of helpfulness.
+- [Customer segmentation analysis](https://github.com/gokselkacar/portfolio/tree/main/Customer_Segmentation_Process): grouped a game company's customers by country, device, gender and age, then estimated average revenue for each group.
+- [Customer lifetime value modeling](https://github.com/gokselkacar/portfolio/tree/main/Customer_Lifetime_Value_Prediction): used a shoe retailer's data to estimate each customer's value over six months and divided customers into four groups.
+- [Relational music catalog](https://github.com/gokselkacar/portfolio/tree/main/Music_Library_Database): designed a SQLite database for songs, artists, albums and playlists and wrote sample searches.
+- [QuickR package](https://github.com/gokselkacar/portfolio/tree/main/QuickR%20Package): built an R package to clean up column names, flag unusual values and draw charts.
+- [Stock price forecasting exploration](https://github.com/gokselkacar/portfolio/tree/main/Stock%20Price%20Prediction%20Tool): used Python to test a random forest model, which combines decision trees, on past stock prices for practice only.
 
 </details>
