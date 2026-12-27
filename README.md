@@ -7,7 +7,7 @@
 
 **[Try my AI projects](https://gokselkacar.github.io/)** · **[Compare models](https://gokselkacar.github.io/how-i-work/comparison/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](https://github.com/gokselkacar/selected-products)**
 
-I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies we're developing [four products](#products-i-work-on) across web, mobile and cloud, and I lead the day-to-day product and development work. I turn business needs into requirements, design the user journeys, direct the AI agents and check the results.
+I'm **Goksel Kacaroglu**, an **AI Solution Developer**. At StartNew Technologies we're developing [four products](#user-content-products-i-work-on) across web, mobile and cloud, and I lead the day-to-day product and development work. I turn business needs into requirements, design the user journeys, direct the AI agents and check the results.
 
 I work mainly with Claude Code and Codex. I built my workflow over months of daily use on real products and still change it as I learn. The agents do most of the hands-on work, from writing code and marketing copy to editing product films. I plan the work, check the agents' reviews and make sure each change meets the requirements.
 
@@ -17,11 +17,13 @@ I work mainly with Claude Code and Codex. I built my workflow over months of dai
 
 ## What I do
 
-<p>
-<picture>
-  <source media="(max-width: 720px)" srcset="./assets/readme/responsibilities-small.svg">
-  <img src="./assets/readme/responsibilities.svg" width="100%" alt="Product strategy. I work out what to build and why, then turn needs into requirements, user journeys and acceptance criteria. Software delivery. I plan the work, split it between agents and check their reviews. A separate agent verifies each change before it merges. Marketing and content. I set the message and the voice. Agents draft site copy, product pages and case studies. I edit them. Video and images. Agents record product films from the real product and edit them as code. I direct them and review each cut. Documents and decisions. Agents research the options and write specs, policies and decision briefs. I review them and recommend what to do. Operations. Agents help with releases, monitoring, costs and trackers. I set their limits and check their work.">
-</picture>
+<p align="center">
+<a href="#user-content-products-i-work-on"><img src="./assets/readme/do-strategy.svg" width="352" alt="Product strategy. I work out what to build and why, then turn needs into requirements, user journeys and acceptance criteria. See the products."></a>
+<a href="#user-content-my-work-at-startnew-technologies"><img src="./assets/readme/do-delivery.svg" width="352" alt="Software delivery. I plan the work, split it between agents and check their reviews. A separate agent verifies each change before it merges. See my work at StartNew Technologies."></a>
+<a href="#user-content-company-website"><img src="./assets/readme/do-marketing.svg" width="352" alt="Marketing and content. I set the message and the voice. Agents draft site copy, product pages and case studies. I edit them. See the company website."></a>
+<a href="#user-content-short-film"><img src="./assets/readme/do-video.svg" width="352" alt="Video and images. Agents record product films from the real product and edit them as code. I direct them and review each cut. See the short film."></a>
+<a href="#user-content-can-an-agent-find-the-last-decision"><img src="./assets/readme/do-decisions.svg" width="352" alt="Documents and decisions. Agents research the options and write specs, policies and decision briefs. I review them and recommend what to do. See the decision search."></a>
+<a href="#user-content-how-i-work"><img src="./assets/readme/do-operations.svg" width="352" alt="Operations. Agents help with releases, monitoring, costs and trackers. I set their limits and check their work. See how I work."></a>
 </p>
 
 My background is in data analysis, business, marketing and e-commerce. I enjoy connecting the business and technical sides of a problem and explaining the trade-offs in plain language.
@@ -98,7 +100,7 @@ StartNew Technologies owns the START products. The code is private, so each prod
 <a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-employability-score-application.md"><img src="./assets/readme/product-career-platform.webp" width="352" alt="Career-readiness platform. START Employability Score Platform. Role-based assessments, an employability score and AI career tools, with branded portals for colleges. Read case study."></a>
 <a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-jobs-career-readiness-events-platform.md"><img src="./assets/readme/product-events-platform.webp" width="352" alt="Events and workshops platform. START Jobs. Find a bootcamp or workshop, register and get a calendar invite. Read case study."></a>
 <a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-yachts-project.md"><img src="./assets/readme/product-marketplace.webp" width="352" alt="Boat and yacht marketplace. Start Yachts. Listing discovery, detail pages and contact workflows for boat buyers. Read case study."></a>
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-canada-marketing-site.md"><img src="./assets/readme/product-marketing-site.webp" width="352" alt="Company and product website. START Canada. Pages for each audience, product films and contact routing. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/start-canada-marketing-site.md"><img id="company-website" src="./assets/readme/product-marketing-site.webp" width="352" alt="Company and product website. START Canada. Pages for each audience, product films and contact routing. Read case study."></a>
 <a href="https://startnew.ca/platform/start-coach">
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/films-small.webp">
