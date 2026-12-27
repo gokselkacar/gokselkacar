@@ -21,7 +21,7 @@ I work mainly with Claude Code and Codex. I built my workflow over months of dai
 <a href="#user-content-products-i-work-on"><img src="./assets/readme/do-strategy.svg" width="352" alt="Product strategy. I work out what to build and why, then turn needs into requirements, user journeys and acceptance criteria. See the products."></a>
 <a href="#user-content-my-work-at-startnew-technologies"><img src="./assets/readme/do-delivery.svg" width="352" alt="Software delivery. I plan the work, split it between agents and check their reviews. A separate agent verifies each change before it merges. See my work at StartNew Technologies."></a>
 <a href="#user-content-company-website"><img src="./assets/readme/do-marketing.svg" width="352" alt="Marketing and content. I set the message and the voice. Agents draft site copy, product pages and case studies. I edit them. See the company website."></a>
-<a href="#user-content-short-film"><img src="./assets/readme/do-video.svg" width="352" alt="Video and images. Agents record product films from the real product and edit them as code. I direct them and review each cut. See the short film."></a>
+<a href="#user-content-short-films"><img src="./assets/readme/do-video.svg" width="352" alt="Video and images. Agents record product films from the real product and edit them as code. I direct them and review each cut. See the short films."></a>
 <a href="#user-content-can-an-agent-find-the-last-decision"><img src="./assets/readme/do-decisions.svg" width="352" alt="Documents and decisions. Agents research the options and write specs, policies and decision briefs. I review them and recommend what to do. See the decision search."></a>
 <a href="#user-content-how-i-work"><img src="./assets/readme/do-operations.svg" width="352" alt="Operations. Agents help with releases, monitoring, costs and trackers. I set their limits and check their work. See how I work."></a>
 </p>
@@ -132,7 +132,7 @@ I use fictional data to show where AI makes mistakes and how a check can catch t
 
 **Code:** [AI Product Guide Checker](https://github.com/gokselkacar/ai-product-guide-checker) · [Bilingual AI Returns Desk](https://github.com/gokselkacar/bilingual-ai-returns-desk) · [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) · [Counted Three Times](https://github.com/gokselkacar/counted-three-times)
 
-### Short film
+### Short films
 
 I turned my invoice test into a one-minute story. Code draws every picture.
 
@@ -141,6 +141,12 @@ I turned my invoice test into a one-minute story. Code draws every picture.
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/film-twelve-small.webp">
   <img src="./assets/readme/film-twelve.webp" width="708" alt="Twelve, a short film made with code. Can you spot the $151.01 mistake that ten automatic checks missed? Watch film.">
+</picture>
+</a>
+<a href="https://gokselkacar.github.io/#films">
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/more-films-small.webp">
+  <img src="./assets/readme/more-films.webp" width="708" alt="All my films. Each film has a note on how I made it. See all films.">
 </picture>
 </a>
 </p>
