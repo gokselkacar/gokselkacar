@@ -130,6 +130,19 @@ I use fictional data to show where AI makes mistakes and how a check can catch t
 
 **Code:** [AI Product Guide Checker](https://github.com/gokselkacar/ai-product-guide-checker) · [Bilingual AI Returns Desk](https://github.com/gokselkacar/bilingual-ai-returns-desk) · [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) · [Counted Three Times](https://github.com/gokselkacar/counted-three-times)
 
+### Short film
+
+I turned my invoice test into a one-minute story. Code draws every picture.
+
+<p align="center">
+<a href="https://gokselkacar.github.io/films/twelve/">
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/readme/film-twelve-small.webp">
+  <img src="./assets/readme/film-twelve.webp" width="708" alt="Twelve, a short film made with code. Can you spot the $151.01 mistake that ten automatic checks missed? Watch film.">
+</picture>
+</a>
+</p>
+
 ### Options journal and ring configurator
 
 I built both with AI coding agents. The journal is for my own research, and the ring website is a demo of an idea.
