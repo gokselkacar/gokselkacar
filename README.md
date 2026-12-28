@@ -1,8 +1,10 @@
 <p>
+<a href="https://gokselkacar.github.io/">
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/readme/agent-loop-small.svg">
-  <img src="./assets/readme/agent-loop.svg" width="100%" alt="I built and run a team of AI agents. One brief goes to several workers. Their changes come back for review and independent verification before they ship.">
+  <img src="./assets/readme/agent-loop.svg" width="100%" alt="I built and run a team of AI agents. One brief goes to several workers. Their changes come back for review and independent verification before they ship. Opens my website.">
 </picture>
+</a>
 </p>
 
 **[Try my AI projects](https://gokselkacar.github.io/)** · **[Compare models](https://gokselkacar.github.io/how-i-work/comparison/)** · **[See&nbsp;6&nbsp;case&nbsp;studies](https://github.com/gokselkacar/selected-products)**
