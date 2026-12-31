@@ -136,7 +136,7 @@ I use fictional data to show where AI makes mistakes and how a check can catch t
 
 ### Creative videos
 
-I turned my invoice test into a one-minute story. Code draws every picture.
+I direct the AI agents that create my videos. I set the goal, watch every cut and push them to meet my standard. In Twelve, below, my invoice test becomes a one-minute story.
 
 <p align="center">
 <a href="https://gokselkacar.github.io/films/twelve/">
