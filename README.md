@@ -132,7 +132,7 @@ I use fictional data to show where AI makes mistakes and how a check can catch t
 </a>
 </p>
 
-**Code:** [AI Product Guide Checker](https://github.com/gokselkacar/ai-product-guide-checker) · [Bilingual AI Returns Desk](https://github.com/gokselkacar/bilingual-ai-returns-desk) · [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) · [Counted Three Times](https://github.com/gokselkacar/counted-three-times)
+**Code:** [Private vs. Hosted AI](https://github.com/gokselkacar/private-vs-hosted-ai) · [Counted Three Times](https://github.com/gokselkacar/counted-three-times)
 
 ### Creative videos
 
@@ -193,7 +193,7 @@ Most of this came from running agents every day on real products and fixing what
 
 **Local agents and search.** I run Hermes, an AI agent, on my own Linux server with open-weight and other models. On my Mac, I use [Qwen3 Embedding through Ollama](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#meaning-search-is-optional) to find earlier decisions even when the wording changes.
 
-**Workflow automation.** In Returns Desk, I use [n8n](https://github.com/gokselkacar/bilingual-ai-returns-desk/blob/main/docs/workflow.md) to route return requests, retry failed steps and pause for a person to review a reply.
+**Workflow automation.** In Returns Desk, I use n8n to route return requests, retry failed steps and pause for a person to review a reply.
 
 **Browser testing and video.** I use Playwright to replay a product guide in the browser and FFmpeg to make [clips I can compare side by side](https://gokselkacar.github.io/how-i-work/guide-checker/).
 
