@@ -159,7 +159,7 @@ I built both with AI coding agents. The journal is for my own research, and the 
 
 <p align="center">
 <a href="https://github.com/gokselkacar/selected-products/blob/main/products/options-master.md"><img src="./assets/readme/own-options.webp" width="352" alt="Options simulator and journal. Options Master. Why did a call lose value when the stock rose? Change volatility and time, then record a paper decision. Read case study."></a>
-<a href="https://github.com/gokselkacar/selected-products/blob/main/products/seed-jewelry.md"><img src="./assets/readme/own-ring.webp" width="352" alt="Ring configurator. Seed Jewelry. A biodegradable jewelry concept with a ring configurator and a planting map. Read case study."></a>
+<a href="https://github.com/gokselkacar/selected-products/blob/main/products/seedring.md"><img src="./assets/readme/own-ring.webp" width="352" alt="Ring configurator. SeedRing. A concept for a ring with flower seeds inside. Design one, then bury it on a city map. Read case study."></a>
 </p>
 
 [All six case studies](https://github.com/gokselkacar/selected-products) · [Data projects](https://github.com/gokselkacar/portfolio)
