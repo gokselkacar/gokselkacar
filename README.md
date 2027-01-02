@@ -77,6 +77,8 @@ In a local test of the public code with 151 invented decisions, the same search 
 
 **[Explore the 151 rows](https://gokselkacar.github.io/how-i-work/decision-rows/)** · [Run the example](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#run-the-example) · [Read the fix](https://github.com/gokselkacar/how-i-work/tree/main/tools/decision-search#what-failed) · [See the test](https://github.com/gokselkacar/how-i-work/blob/main/tools/decision-search/tests/test_decision_search.py#L67-L81)
 
+I also use short decision briefs. [Read a decision brief](https://github.com/gokselkacar/private-vs-hosted-ai/blob/main/reading/executive-summary.md)
+
 ## My work at StartNew Technologies
 
 I have worked at StartNew Technologies as an AI Solution Developer since October 2025. I lead the day-to-day product and development work on the company's career-readiness platform, events platform, boat marketplace and website. I set up and run the AI agent workflow we use to build and operate them. I also directed the AI-assisted curation of assessment questions.
@@ -162,7 +164,7 @@ I built both with AI coding agents. The journal is for my own research, and the 
 <a href="https://github.com/gokselkacar/selected-products/blob/main/products/seedring.md"><img src="./assets/readme/own-ring.webp" width="352" alt="Ring configurator. SeedRing. A concept for a ring with flower seeds inside. Design one, then bury it on a city map. Read case study."></a>
 </p>
 
-[All six case studies](https://github.com/gokselkacar/selected-products) · [Data projects](https://github.com/gokselkacar/portfolio)
+[See how the ring site was checked](https://github.com/gokselkacar/selected-products/blob/main/products/seedring.md#user-content-how-it-was-checked) · [All six case studies](https://github.com/gokselkacar/selected-products) · [Data projects](https://github.com/gokselkacar/portfolio)
 
 ## What I learned from working with agents
 
